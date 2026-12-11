@@ -47,9 +47,9 @@
     {
       "if_caption_mentions": "anything else about Release the Kraken (tickets, early bird, line-up, camping, Beyond Blue, share posts)",
       "ig_comments": [
-        "🎟️ Early-bird waitlist: krakenexpeditions.com.au/waitlist"
+        "🎟️ Release The Kraken Festival™ Ticket Ballot is open: krakenexpeditions.com.au/ballot"
       ],
-      "fb_comment": "Join the early-bird waitlist 👇\nhttps://krakenexpeditions.com.au/waitlist"
+      "fb_comment": "🎟️ Release The Kraken Festival™ Ticket Ballot is open 👇\nhttps://krakenexpeditions.com.au/ballot"
     }
   ],
   "posts": [
@@ -67,19 +67,20 @@
       "clip": "festival-promo/posts/2026-11-18-share-reel.mp4",
       "first_line": "Help us raise $1 million for Beyond Blue",
       "ig_comments": [
-        "🎟️ Early-bird waitlist: krakenexpeditions.com.au/waitlist"
+        "🎟️ Release The Kraken Festival™ Ticket Ballot is open: krakenexpeditions.com.au/ballot"
       ],
-      "fb_comment": "Join the early-bird waitlist 👇\nhttps://krakenexpeditions.com.au/waitlist",
+      "fb_comment": "🎟️ Release The Kraken Festival™ Ticket Ballot is open 👇\nhttps://krakenexpeditions.com.au/ballot",
       "fb_first_line": "One goal: $1 million for Beyond Blue"
     },
     {
       "clip": "festival-promo/posts/2026-11-20-share-post.jpg",
       "first_line": "Every share gets us closer",
       "ig_comments": [
-        "🎟️ Early-bird waitlist: krakenexpeditions.com.au/waitlist"
+        "🎟️ Release The Kraken Festival™ Ticket Ballot is open: krakenexpeditions.com.au/ballot"
       ],
-      "fb_comment": "Join the early-bird waitlist 👇\nhttps://krakenexpeditions.com.au/waitlist",
+      "fb_comment": "🎟️ Release The Kraken Festival™ Ticket Ballot is open 👇\nhttps://krakenexpeditions.com.au/ballot",
       "fb_first_line": "Help us get the word out"
     }
-  ]
+  ],
+  "_note_dec2026": "12 Dec 2026: Phill stopped the early-bird waitlist. Never post the waitlist link again; general festival posts get the Ticket Ballot link (krakenexpeditions.com.au/ballot)."
 }
